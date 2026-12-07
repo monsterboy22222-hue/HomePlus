@@ -20,8 +20,8 @@ HomePlus lets your players save locations and teleport back to them with a menu 
 
 ## Download
 
-- Modrinth: https://modrinth.com/plugin/YOUR-SLUG
-- Support and questions: https://discord.gg/YOUR_INVITE_CODE
+- Modrinth: https://modrinth.com/plugin/homeplus
+- Support and questions: https://discord.com/invite/WMAPkNd6tk
 
 ## Features
 
