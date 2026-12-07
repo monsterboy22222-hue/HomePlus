@@ -21,6 +21,7 @@ HomePlus lets your players save locations and teleport back to them with a menu 
 ## Download
 
 - Modrinth: https://modrinth.com/plugin/homeplus
+- PaperMC: https://hangar.papermc.io/Cisso/HomePlus
 - Support and questions: https://discord.com/invite/WMAPkNd6tk
 
 ## Features
@@ -84,6 +85,9 @@ storage:
 3. Edit `plugins/HomePlus/config.yml` and run `/homesreload`
 
 ## Screenshots
+<img width="1917" height="293" alt="Snímka obrazovky 2026-12-06 122118" src="https://github.com/user-attachments/assets/a23453cf-c43d-42ec-8d1a-c1479f6bfe15" />
+<img width="345" height="77" alt="Snímka obrazovky 2026-12-06 122142" src="https://github.com/user-attachments/assets/d8150810-e4e3-4280-82fa-15743117052c" />
+<img width="652" height="90" alt="Snímka obrazovky 2026-12-06 121902" src="https://github.com/user-attachments/assets/bb373664-e6e3-4608-84c0-acd06332a346" />
 
 <!-- Upload your screenshots to the images folder and uncomment these lines:
 ![Homes GUI](images/gui.png)
